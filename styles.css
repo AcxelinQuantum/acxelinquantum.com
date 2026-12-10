@@ -27,3 +27,6 @@ body{padding-top:78px;padding-bottom:0}.site-header{position:fixed;inset:0 0 aut
 .limits ul{margin:12px 0 0;padding-left:18px;color:var(--muted);font-size:13px;max-width:900px}.limits li{margin:4px 0}
 @media(max-width:800px){.proof-grid{grid-template-columns:1fr 1fr}.product-film{padding:40px 0}}
 .certificate-art{overflow:hidden}
+
+/* Accessibility: slightly larger supporting text across all pages */
+nav{font-size:15px}.product-card p,.feature-grid p,.steps p,.roadmap>div>p,.technology-grid p,.ecosystem-layers p,.solution-card p,.industry-paths span,.service-list p{font-size:15px}.footer-grid a,.footer-brand p,.footer-bottom,.person p,.form-note,.legal-updated{font-size:14px}.contact-form label{font-size:14px}
