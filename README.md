@@ -4,19 +4,19 @@ Static, responsive website source for Acxelin Quantum. The visual system uses a 
 
 ## Pages
 
-- `/index.html` — homepage, five-product platform, ecosystem diagram, QCertificate/QGuard comparison, services and demo CTA.
+- `/index.html` — homepage, solution-accelerator portfolio, ecosystem diagram, QCertificate/QGuard comparison, services and demo CTA.
 - `/about.html`, `/solutions.html`, `/industries.html`, `/services.html`, `/contact.html` — proposed site-map pages.
 - `/sitemap.html` — complete category and bullet-point directory.
 - `/privacy.html`, `/terms.html`, `/cookies.html`, `/faq.html`, `/research-papers.html` — Quantum-specific legal, FAQ and research placeholder pages.
 - `products/`, `solutions/`, `services/`, `technologies/`, `ecosystem/`, `resources/`, and `company/` — separate entry pages for each sitemap bullet. These route into a shared capability renderer so messaging and contact behavior stay consistent.
 - `/confidentialvm.html` — canonical Confidential VM product URL (`acxelinquantum.com/confidentialvm`).
-- `/quantum/qcertificate.html`, `/quantum/qguard.html`, `/quantum/quantumreadiness.html`, `/quantum/quantumvpn.html` — canonical quantum product URL pattern (`acxelinquantum.com/quantum/{product_name}`). The QCertificate redirect preserves the detailed page under `/products/qcertificate.html`.
+- `/quantum/qcertificate.html`, `/quantum/qguard.html`, `/quantum/quantumreadiness.html`, `/quantum/qipvpn.html` — canonical quantum product URL pattern (`acxelinquantum.com/quantum/{product_name}`). The QCertificate redirect preserves the detailed page under `/products/qcertificate.html`.
 
-## Product positioning
+## Solution accelerator positioning
 
 QCertificate is a separately licensed, self-managed private PQC Certificate Authority. It is distinct from QGuard (TLS/mTLS edge gateway). QCertificate covers ML-DSA 44/65/87 and SLH-DSA pathways, ACME/EST, issuance, renewal, revocation, CRL/OCSP, key storage options, console operation and audit evidence.
 
-The copy intentionally does not imply public browser trust or FIPS 140-3 validation. The standalone packaging is newly requested and should be confirmed during implementation and commercial scoping.
+The copy intentionally does not imply public browser trust or FIPS 140-3 validation. The standalone accelerator packaging is newly requested and should be confirmed during implementation and commercial scoping.
 
 ## Source basis
 
