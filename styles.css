@@ -30,3 +30,6 @@ body{padding-top:78px;padding-bottom:0}.site-header{position:fixed;inset:0 0 aut
 
 /* Accessibility: slightly larger supporting text across all pages */
 nav{font-size:15px}.product-card p,.feature-grid p,.steps p,.roadmap>div>p,.technology-grid p,.ecosystem-layers p,.solution-card p,.industry-paths span,.service-list p{font-size:15px}.footer-grid a,.footer-brand p,.footer-bottom,.person p,.form-note,.legal-updated{font-size:14px}.contact-form label{font-size:14px}
+
+.industry-sections article{overflow:hidden}.industry-sections article img{display:block;width:calc(100% + 50px);height:170px;margin:-25px -25px 22px;object-fit:cover}.industry-sections article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:25px}
+@media(max-width:800px){.industry-sections article img{height:150px}}
