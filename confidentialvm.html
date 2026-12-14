@@ -1,1 +1,170 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Confidential VM | Acxelin Quantum</title><link rel="icon" type="image/png" href="assets/AQ-favicon.png"><meta name="description" content="Confidential VM protects sensitive workloads with attested compute and protected memory boundaries."><link rel="stylesheet" href="styles.css"></head><body><header class="site-header"><a class="brand" href="index.html"><img class="brand-logo" src="assets/AQ-logo.png" alt="Acxelin Quantum"></a><nav><a href="index.html#products">Solution Accelerators</a><a href="solutions.html">Solutions</a><a href="industries.html">Industries</a><a class="nav-cta" href="contact.html">Book a conversation</a></nav></header><main><section class="product-hero shell"><div><p class="eyebrow">CONFIDENTIAL COMPUTING</p><h1>Confidential VM</h1><p class="hero-sub">Keep data protected while it is being processed.</p><p class="lede">Create isolated execution environments with attestation and protected memory boundaries for workloads that cannot afford to expose their data in use.</p><a class="button primary" href="mailto:info@acxelinquantum.com?subject=Confidential%20VM%20demo">Request a solution demo</a></div><div class="certificate-art"><div class="cert-core">VM</div><div class="cert-ring r-a"></div><div class="cert-ring r-b"></div><div class="cert-label l-a">ATTESTED</div><div class="cert-label l-b">DATA IN USE</div></div></section><section class="shell section"><div class="feature-grid"><article><b>01</b><h3>Protected memory</h3><p>Reduce exposure while sensitive workloads run.</p></article><article><b>02</b><h3>Remote attestation</h3><p>Establish workload state before releasing secrets.</p></article><article><b>03</b><h3>Policy integration</h3><p>Connect identity, keys and workload policy.</p></article><article><b>04</b><h3>Outcome delivery</h3><p>Move from architecture to a validated pilot.</p></article></div></section></main><footer class="site-footer"></footer><script src="footer.js"></script></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Confidential VM | Acxelin Quantum</title><link rel="icon" type="image/png" href="assets/AQ-favicon.png"><meta name="description" content="Confidential VM protects sensitive workloads with attested compute and protected memory boundaries."><link rel="stylesheet" href="styles.css"><style>.dark-section .steps p,.dark-section .section-intro p{color:#c8bfad}.dark-section .steps div{border-top-color:#ffe48a}.dark-section .steps span{color:#fffdf8}</style></head><body><header class="site-header"><a class="brand" href="index.html"><img class="brand-logo" src="assets/AQ-logo.png" alt="Acxelin Quantum"></a><nav><a href="index.html#products">Solution Accelerators</a><a href="solutions.html">Solutions</a><a href="industries.html">Industries</a><a class="nav-cta" href="contact.html">Book a conversation</a></nav></header><main>
+<section class="product-hero shell">
+<div>
+<p class="eyebrow">CONFIDENTIAL COMPUTING</p>
+<h1>Confidential VM</h1>
+<p class="hero-sub">Keep data protected while it is being processed.</p>
+<p class="lede">An isolated execution environment on AMD SEV-SNP hardware, with attestation and protected memory boundaries for workloads that cannot afford to expose their data in use.</p>
+<a class="button primary" href="mailto:info@acxelinquantum.com?subject=Confidential%20VM%20demo">Request a solution demo</a>
+</div>
+<div class="certificate-art"><div class="cert-core">VM</div><div class="cert-ring r-a"></div><div class="cert-ring r-b"></div><div class="cert-label l-a">ATTESTED</div><div class="cert-label l-b">DATA IN USE</div></div>
+</section>
+
+<section class="shell section">
+<div class="section-intro">
+<p class="eyebrow">WHAT THE HARDWARE GIVES YOU</p>
+<h2>Protection that does not depend on trusting the operator.</h2>
+<p>Encryption normally covers data at rest and in transit. This covers it while it is being used.</p>
+</div>
+<div class="feature-grid">
+<article><b>01</b><h3>Hardware memory encryption</h3><p>Data stays encrypted while in use, even from the host and the hypervisor.</p></article>
+<article><b>02</b><h3>Isolation from the operator</h3><p>Workloads are walled off from the cloud provider and from other tenants.</p></article>
+<article><b>03</b><h3>Remote attestation</h3><p>Cryptographic proof the VM is genuine and unmodified before secrets are released.</p></article>
+<article><b>04</b><h3>No code changes</h3><p>Existing applications run as they are, with no rewrite needed.</p></article>
+</div>
+</section>
+
+<section class="shell section">
+<div class="section-intro">
+<p class="eyebrow">TWO WAYS IN</p>
+<h2>An administrator console and a user console, both behind MFA.</h2>
+<p>Access to the enclave is split. Administrators manage what runs and who may use it; users sign in and work. Both present a password and a six-digit code from an authenticator app, set up on first sign-in.</p>
+</div>
+<svg class="flow-diagram" viewBox="0 0 960 330" role="img" aria-label="An administrator console and a user console, each behind multi-factor authentication, both entering the same confidential VM">
+<g fill="none" stroke="#c99727" stroke-width="2.5" stroke-dasharray="8 7"><path d="M250 150v52"/><path d="M710 150v52"/></g>
+<g fill="#fffdf8" stroke="#c99727" stroke-width="2"><rect x="70" y="24" width="360" height="126" rx="16"/><rect x="530" y="24" width="360" height="126" rx="16"/></g>
+<g fill="#231f17" font-family="system-ui,sans-serif"><text x="100" y="66" font-size="19" font-weight="700">Administrator console</text><text x="560" y="66" font-size="19" font-weight="700">User console</text></g>
+<g fill="#6f685c" font-size="14" font-family="system-ui,sans-serif"><text x="100" y="92">Deploy apps, manage accounts,</text><text x="100" y="112">grant and revoke access.</text><text x="560" y="92">Sign in and use only the apps</text><text x="560" y="112">switched on for that account.</text></g>
+<g fill="#c99727" font-size="11" font-weight="700" font-family="system-ui,sans-serif" letter-spacing="1"><text x="100" y="136">PASSWORD + 6-DIGIT CODE</text><text x="560" y="136">PASSWORD + 6-DIGIT CODE</text></g>
+<rect x="70" y="202" width="820" height="104" rx="16" fill="#2b2923"/>
+<g font-family="system-ui,sans-serif"><text x="480" y="246" font-size="20" font-weight="700" fill="#fffdf8" text-anchor="middle">Confidential VM</text><text x="480" y="275" font-size="14" fill="#c8bfad" text-anchor="middle">AMD SEV-SNP &#183; memory encrypted in use &#183; operator locked out</text></g>
+</svg>
+<div class="steps">
+<div><b>ADMINISTRATOR</b><span>Decides what exists</span><p>Deploys applications, manages accounts, and grants or revokes access to each app. Admin sign-in is separate from ordinary user sign-in.</p></div>
+<div><b>USER</b><span>Uses what they are given</span><p>Signs in, sets up their own second factor, and reaches only the applications switched on for them. A new account starts with none.</p></div>
+</div>
+</section>
+
+<section class="shell section">
+<div class="section-intro">
+<p class="eyebrow">GRANTING ACCESS</p>
+<h2>An account on its own grants nothing.</h2>
+<p>Access is given per application, by an administrator, and can be taken back the same way. A new account starts with no access at all.</p>
+</div>
+<svg class="flow-diagram" viewBox="0 0 960 200" role="img" aria-label="Four steps: create the account, switch on an app, the user signs in, revoke at any time">
+<path d="M120 86h720" fill="none" stroke="#e5dccb" stroke-width="2.5"/>
+<g fill="none" stroke="#c99727" stroke-width="2.5"><path d="M120 86h480"/></g>
+<g>
+<circle cx="120" cy="86" r="26" fill="#c99727"/><circle cx="360" cy="86" r="26" fill="#c99727"/><circle cx="600" cy="86" r="26" fill="#c99727"/><circle cx="840" cy="86" r="26" fill="#fffdf8" stroke="#c99727" stroke-width="2.5"/>
+</g>
+<g font-family="system-ui,sans-serif" font-size="16" font-weight="700" text-anchor="middle"><text x="120" y="92" fill="#fffdf8">1</text><text x="360" y="92" fill="#fffdf8">2</text><text x="600" y="92" fill="#fffdf8">3</text><text x="840" y="92" fill="#c99727">4</text></g>
+<g font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#231f17" text-anchor="middle"><text x="120" y="150">Create account</text><text x="360" y="150">Switch on an app</text><text x="600" y="150">User signs in</text><text x="840" y="150">Revoke anytime</text></g>
+<g font-family="system-ui,sans-serif" font-size="13" fill="#6f685c" text-anchor="middle"><text x="120" y="172">no access yet</text><text x="360" y="172">per application</text><text x="600" y="172">sees only those apps</text><text x="840" y="172">app untouched</text></g>
+</svg>
+<div class="steps">
+<div><b>STEP 01</b><span>Create the account</span><p>An administrator creates it from the console. It starts with no application access.</p></div>
+<div><b>STEP 02</b><span>Switch on an app</span><p>Each application is enabled for that account individually. The console shows who may use what.</p></div>
+<div><b>STEP 03</b><span>The user signs in</span><p>Password, then the six-digit code. They see only the applications granted to them.</p></div>
+<div><b>STEP 04</b><span>Revoke at any time</span><p>Access can be withdrawn, or the account removed, without touching the application itself.</p></div>
+</div>
+</section>
+
+<section class="shell section">
+<div class="section-intro">
+<p class="eyebrow">ATTESTATION ON FIRST USE</p>
+<h2>The first message proves the machine before it answers.</h2>
+<p>Attestation is not a setup step that happened once, months ago. The first request of a session triggers a live check, and the user watches each stage confirm as it passes. If a stage cannot be confirmed, the response is marked as not attested.</p>
+</div>
+<svg class="flow-diagram" viewBox="0 0 960 300" role="img" aria-label="The attestation chain: VM booted, real SEV-SNP hardware, PCR 23 verified, key released from the TPM, model loaded in encrypted RAM, response sealed over mTLS">
+<g fill="none" stroke="#c99727" stroke-width="2.5" stroke-dasharray="7 6"><path d="M160 92h110"/><path d="M430 92h110"/><path d="M700 92h110"/><path d="M160 226h110"/><path d="M430 226h110"/><path d="M700 226h110"/></g>
+<g fill="#fffdf8" stroke="#c99727" stroke-width="2"><rect x="24" y="48" width="270" height="88" rx="14"/><rect x="294" y="48" width="270" height="88" rx="14"/><rect x="564" y="48" width="270" height="88" rx="14"/><rect x="24" y="182" width="270" height="88" rx="14"/><rect x="294" y="182" width="270" height="88" rx="14"/><rect x="564" y="182" width="270" height="88" rx="14"/></g>
+<g font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#c99727" letter-spacing="1"><text x="48" y="76">01</text><text x="318" y="76">02</text><text x="588" y="76">03</text><text x="48" y="210">04</text><text x="318" y="210">05</text><text x="588" y="210">06</text></g>
+<g font-family="system-ui,sans-serif" font-size="16" font-weight="700" fill="#231f17"><text x="48" y="103">VM booted</text><text x="318" y="103">Real SEV-SNP silicon</text><text x="588" y="103">PCR 23 verified</text><text x="48" y="237">Key released by TPM</text><text x="318" y="237">Model in encrypted RAM</text><text x="588" y="237">Sealed over mTLS</text></g>
+<g font-family="system-ui,sans-serif" font-size="13" fill="#6f685c"><text x="48" y="124">the API is answering</text><text x="318" y="124">not an emulator</text><text x="588" y="124">boot measurement matches</text><text x="48" y="258">only against that measurement</text><text x="318" y="258">never written to disk</text><text x="588" y="258">then, and only then, it answers</text></g>
+<path d="M860 92q46 0 46 67t-46 67" fill="none" stroke="#c99727" stroke-width="2.5" stroke-dasharray="7 6"/>
+</svg>
+<div class="steps">
+<div><b>01</b><span>VM booted</span><p>The enclave is up and the API is answering.</p></div>
+<div><b>02</b><span>Real SEV-SNP silicon</span><p>Verified as a genuine AMD confidential VM, not an emulator.</p></div>
+<div><b>03</b><span>PCR 23 verified</span><p>The Certifier checks the boot measurement against the approved value.</p></div>
+<div><b>04</b><span>Key released by the TPM</span><p>The sealing key is released only against a matching measurement.</p></div>
+<div><b>05</b><span>Model in encrypted RAM</span><p>Weights are decrypted into hardware-encrypted memory, never to disk.</p></div>
+<div><b>06</b><span>Sealed over mTLS</span><p>Only then is the answer returned, over a mutually authenticated channel.</p></div>
+</div>
+</section>
+
+<section class="shell section">
+<div class="section-intro">
+<p class="eyebrow">EVIDENCE YOU CAN CHECK</p>
+<h2>A signed hardware report, not our assurance.</h2>
+<p>Behind every session is a raw attestation report: the SEV-SNP measurement, the VCEK certificate, and the chain back to AMD&#8217;s published root. It can be read in the browser or downloaded and verified independently, without involving us.</p>
+</div>
+<div class="feature-grid">
+<article><b>EK</b><h3>A real TPM</h3><p>The endorsement key proves the chip is genuine silicon, not software.</p></article>
+<article><b>AK</b><h3>A signed quote</h3><p>The attestation key signs the boot measurements the Certifier then checks.</p></article>
+<article><b>SEAL</b><h3>Keys stay put</h3><p>The model key unlocks only when the measurement matches the approved value.</p></article>
+<article><b>VCEK</b><h3>Back to AMD</h3><p>The report&#8217;s signature chains to AMD&#8217;s published root, so the proof is not ours to forge.</p></article>
+</div>
+</section>
+
+<section class="dark-section">
+<div class="shell">
+<div class="section-intro">
+<p class="eyebrow">FIVE LAYERS OF PROTECTION</p>
+<h2>Defence around the machine, not only inside it.</h2>
+<p>Confidential computing protects the data. These layers defend the machine around it. Each works on its own; none depends on the others.</p>
+</div>
+<svg class="flow-diagram" viewBox="0 0 960 400" role="img" aria-label="Five nested layers of protection around the confidential VM: auto lockout, tamper log bridge, intruder blocker, egress firewall and app self-healing">
+<g fill="none" stroke="#ffe48a" stroke-width="2" opacity=".9">
+<rect x="30" y="20" width="900" height="360" rx="22"/><rect x="92" y="56" width="776" height="288" rx="20" opacity=".82"/><rect x="154" y="92" width="652" height="216" rx="18" opacity=".66"/><rect x="216" y="128" width="528" height="144" rx="16" opacity=".5"/><rect x="278" y="164" width="404" height="72" rx="14" opacity=".36"/>
+</g>
+<rect x="486" y="182" width="186" height="40" rx="10" fill="#ffe48a"/>
+<text x="579" y="208" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#2b2923" text-anchor="middle">Confidential VM</text>
+<g font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#ffe48a"><text x="48" y="44">LAYER 1 &#183; AUTO LOCKOUT</text><text x="110" y="80">LAYER 2 &#183; TAMPER LOG BRIDGE</text><text x="172" y="116">LAYER 3 &#183; INTRUDER BLOCKER</text><text x="234" y="152">LAYER 4 &#183; EGRESS FIREWALL</text><text x="298" y="208" fill="#c8bfad">LAYER 5 &#183; SELF-HEALING</text></g>
+</svg>
+<div class="steps">
+<div><b>LAYER 1</b><span>Auto lockout</span><p>Accounts lock automatically after repeated failed logins, stopping brute-force attempts.</p></div>
+<div><b>LAYER 2</b><span>Tamper log bridge</span><p>Evidence is mirrored off the machine as it is written, so an intruder cannot erase their own tracks.</p></div>
+<div><b>LAYER 3</b><span>Intruder blocker</span><p>Detected intrusion attempts are blocked automatically, with no manual response needed.</p></div>
+<div><b>LAYER 4</b><span>Egress firewall</span><p>Outbound traffic is restricted twice over: a proxy inside the VM and a network rule outside it. Neither depends on the other.</p></div>
+<div><b>LAYER 5</b><span>App self-healing</span><p>A tampered application is stopped, its trusted configuration restored, and the app rebuilt from a clean image.</p></div>
+</div>
+</div>
+</section>
+
+<section class="shell section">
+<div class="section-intro">
+<p class="eyebrow">YOUR OWN APPLICATIONS</p>
+<h2>Deploy an app by uploading its Docker image.</h2>
+<p>The enclave is not limited to one application. An administrator uploads an image, seals whatever it needs to keep private, and brings it up inside the confidential VM.</p>
+</div>
+<svg class="flow-diagram" viewBox="0 0 960 230" role="img" aria-label="Deployment pipeline: upload a Docker image, seal its secrets and files, fingerprint check against the approved list, then the app runs inside the enclave">
+<g fill="none" stroke="#c99727" stroke-width="2.5"><path d="M224 96h56"/><path d="M448 96h56"/><path d="M672 96h56"/></g>
+<g fill="none" stroke="#c99727" stroke-width="2.5"><path d="M272 90l10 6-10 6"/><path d="M496 90l10 6-10 6"/><path d="M720 90l10 6-10 6"/></g>
+<g fill="#fffdf8" stroke="#c99727" stroke-width="2"><rect x="24" y="48" width="200" height="96" rx="14"/><rect x="280" y="48" width="168" height="96" rx="14"/><rect x="504" y="48" width="168" height="96" rx="14"/></g>
+<rect x="728" y="48" width="208" height="96" rx="14" fill="#2b2923"/>
+<g font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#231f17" text-anchor="middle"><text x="124" y="90">Docker image</text><text x="364" y="90">Seal secrets</text><text x="588" y="90">Fingerprint</text></g>
+<text x="832" y="90" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#fffdf8" text-anchor="middle">App running</text>
+<g font-family="system-ui,sans-serif" font-size="13" fill="#6f685c" text-anchor="middle"><text x="124" y="114">uploaded as a .tar</text><text x="364" y="114">keys, or a whole</text><text x="364" y="131">model file, via TPM</text><text x="588" y="114">checked against the</text><text x="588" y="131">approved list</text></g>
+<text x="832" y="114" font-family="system-ui,sans-serif" font-size="13" fill="#c8bfad" text-anchor="middle">inside the enclave</text>
+<g font-family="system-ui,sans-serif" font-size="13" fill="#6f685c"><text x="24" y="190">Attested as it comes up, so the people using it just sign in and work &#8212; there is no verification step for them to wait through.</text></g>
+</svg>
+<div class="steps">
+<div><b>01</b><span>Upload the image</span><p>A Docker image as a <code>.tar</code> file. No rebuild for the enclave, no code changes.</p></div>
+<div><b>02</b><span>Seal its secrets</span><p>API keys and credentials are sealed through the TPM, never written to disk unencrypted.</p></div>
+<div><b>03</b><span>Seal a whole file</span><p>A proprietary model or dataset can be sealed exactly as the language model&#8217;s own weights are.</p></div>
+<div><b>04</b><span>Grant and revoke</span><p>Switch the app on for the accounts that should have it. To everyone else it does not exist.</p></div>
+<div><b>05</b><span>Remove it cleanly</span><p>An application can be deleted from the console, taking its sealed material with it.</p></div>
+<div><b>06</b><span>No waiting</span><p>Because the check happens as the app starts, users simply sign in and work.</p></div>
+</div>
+</section>
+
+<section class="shell section">
+<div class="section-intro">
+<p class="eyebrow">NEXT STEP</p>
+<h2>See it running on real hardware.</h2>
+<p>A walkthrough on a live AMD SEV-SNP confidential VM, with the attestation report open alongside it.</p>
+</div>
+<a class="button primary" href="mailto:info@acxelinquantum.com?subject=Confidential%20VM%20demo">Request a solution demo</a>
+</section>
+</main><footer class="site-footer"></footer><script src="footer.js"></script></body></html>
