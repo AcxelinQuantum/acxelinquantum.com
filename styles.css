@@ -33,3 +33,31 @@ nav{font-size:15px}.product-card p,.feature-grid p,.steps p,.roadmap>div>p,.tech
 
 .industry-sections article{overflow:hidden}.industry-sections article img{display:block;width:calc(100% + 50px);height:170px;margin:-25px -25px 22px;object-fit:cover}.industry-sections article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:25px}
 @media(max-width:800px){.industry-sections article img{height:150px}}
+
+/* Trust Fabric: portrait diagram on small screens; keep decorative rings inside the viewport */
+.trust-fabric-mobile{display:none}
+@media(max-width:800px){.trust-fabric-diagram{display:none}.trust-fabric-mobile{display:block;width:100%;max-width:420px;height:auto;margin:10px auto 0}.hero-art,.gold-hero-art,.certificate-art,.team-diagram{overflow:hidden}}
+
+/* Product access gate: the form comes first; the walkthrough appears only after it is submitted */
+.product-access{background:var(--dark);padding:90px 0;scroll-margin-top:70px}
+.gate-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.gate-stage h2{font-size:clamp(38px,5vw,64px);line-height:1;letter-spacing:-.06em;margin:0 0 18px;color:#fffdf8}
+.gate-pitch{font-size:21px;line-height:1.4;color:#c8bfad;max-width:440px;margin:0}
+.gate-form{margin-top:0;background:var(--paper);border-radius:18px;padding:28px;box-shadow:0 30px 70px #00000033}
+.gate-form .form-note{margin:0;font-size:13px;color:var(--muted)}
+.product-access.unlocked .gate-grid{grid-template-columns:1fr;gap:20px}
+.product-access figure{margin:0}
+.product-access video{width:100%;height:auto;display:block;border-radius:18px;background:#000;box-shadow:0 30px 70px #00000055}
+.product-access figcaption{display:flex;flex-wrap:wrap;gap:6px 14px;color:#c8bfad;font-size:14px;margin-top:16px}
+.product-access figcaption strong{color:#fffdf8}
+.gate-thanks{color:#c8bfad;margin:0;font-size:15px}
+.gate-thanks a{color:#fffdf8;font-weight:750}
+@media(max-width:800px){.product-access{padding:64px 0}.gate-grid{grid-template-columns:1fr;gap:26px}.gate-form{padding:22px}.gate-pitch{font-size:18px}}
+
+/* Shared header: mobile menu (built by footer.js on every page) */
+@media(max-width:800px){.site-header.nav-open nav{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:4px;padding:14px 18px 20px;background:#fffdf8;border-bottom:1px solid var(--line);box-shadow:0 18px 30px #231f1714}.site-header.nav-open nav a{padding:10px 4px}.site-header.nav-open nav .nav-cta{text-align:center;margin-top:6px}}
+
+button.button{font:inherit;font-weight:750;border:0;cursor:pointer}
+
+.glance{padding-top:40px}.glance .section-intro{margin-bottom:28px}.glance-grid{grid-template-columns:repeat(3,1fr);gap:28px}
+@media(max-width:800px){.glance{padding-top:20px}.glance-grid{grid-template-columns:1fr}}

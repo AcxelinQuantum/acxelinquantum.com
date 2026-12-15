@@ -31,3 +31,11 @@ The complete page set is linked through the homepage header, the site map and th
 ## Inquiry flow
 
 Every capability entry routes to the contact form with a prefilled subject and description. The visitor must provide name, company email, mobile phone, company website and description; all fields remain editable. The static form uses a `mailto:` handoff until a server-side form endpoint is selected.
+
+## Product access gate
+
+`product-gate.js` shows only a short "Step inside" form; the product walkthrough video is added to the page only after the visitor submits name, company email (free-mail domains are rejected), mobile phone and company website. The lead is handed off by `mailto:` until `FORM_ENDPOINT` in that file is set to a server endpoint (JSON POST). Unlocking is remembered per product in `localStorage`. This is a client-side gate only: the MP4 files are still publicly reachable by URL, so real access control needs a server.
+
+## Shared header
+
+`footer.js` builds the header navigation and the mobile menu on every page, so the nav stays identical site-wide.
